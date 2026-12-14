@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Angrenda ishonchli ustalarni toping — Usta24">
+  <title>Usta24 — Angrenda usta topish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">U</span> Usta<span>24</span></a>
+    <nav>
+      <a href="#services">Xizmatlar</a>
+      <a href="#how">Qanday ishlaydi?</a>
+      <a href="#masters">Ustalar</a>
+    </nav>
+    <button class="btn btn-outline" id="addMasterTop">Usta bo‘lish</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> ANGREN UCHUN XIZMATLAR PLATFORMASI</div>
+        <h1>Yaxshi usta kerakmi?<br><span>Usta24 dan toping.</span></h1>
+        <p class="hero-text">Angrendagi elektrik, santexnik, remontchi va boshqa mutaxassislarni bir joydan toping.</p>
+        <div class="search-panel">
+          <span class="search-icon">⌕</span>
+          <input id="searchInput" type="search" placeholder="Masalan: santexnik, elektrik...">
+          <button class="btn btn-primary" id="searchBtn">Usta topish</button>
+        </div>
+        <div class="hero-note">✓ Mahalliy ustalar &nbsp; ✓ To‘g‘ridan-to‘g‘ri bog‘lanish</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-circle"></div>
+        <div class="tool-card tool-one">🔧 <span>Ta’mirlash</span></div>
+        <div class="tool-card tool-two">⚡ <span>Elektrik</span></div>
+        <div class="hero-emoji">🧰</div>
+        <div class="floating-rating">⭐ 4.9 <small>Ustalar reytingi</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <div><div class="eyebrow">XIZMAT TURINI TANLANG</div><h2>Sizga qanday usta kerak?</h2></div>
+        <p>Kerakli yo‘nalishni tanlang va mos ustalarni ko‘ring.</p>
+      </div>
+      <div class="category-grid" id="categoryGrid">
+        <button class="category active" data-category="Barchasi"><span>✦</span>Barchasi</button>
+        <button class="category" data-category="Elektrik"><span>⚡</span>Elektrik</button>
+        <button class="category" data-category="Santexnik"><span>🚿</span>Santexnik</button>
+        <button class="category" data-category="Remont"><span>🛠️</span>Remont</button>
+        <button class="category" data-category="Maishiy texnika"><span>🧊</span>Texnika</button>
+        <button class="category" data-category="Mebel"><span>🪑</span>Mebel</button>
+      </div>
+    </section>
+
+    <section class="section masters-section" id="masters">
+      <div class="section-heading">
+        <div><div class="eyebrow">ANGREN MUTAXASSISLARI</div><h2>Tavsiya etiladigan ustalar</h2></div>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="master-grid" id="masterGrid"></div>
+      <div class="empty-state hidden" id="emptyState">Bu yo‘nalishda hozircha usta topilmadi. Boshqa kategoriyani tanlang.</div>
+      <p class="demo-note">Namoyish uchun namunaviy profillar. Haqiqiy ustalar ma’lumotlari bilan almashtiring.</p>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-heading centered">
+        <div><div class="eyebrow">JUDAYAM OSON</div><h2>Usta topish — 3 qadamda</h2></div>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="step-number">01</div><div class="step-icon">🔎</div><h3>Xizmatni tanlang</h3><p>Kerakli usta turini qidiring yoki kategoriyadan tanlang.</p></div>
+        <div class="step"><div class="step-number">02</div><div class="step-icon">👨‍🔧</div><h3>Ustani tanlang</h3><p>Ustaning tajribasi, xizmat turi va telefonini ko‘ring.</p></div>
+        <div class="step"><div class="step-number">03</div><div class="step-icon">📞</div><h3>Bog‘laning</h3><p>Ustaga qo‘ng‘iroq qiling va ish vaqtini kelishib oling.</p></div>
+      </div>
+    </section>
+
+    <section class="join-banner">
+      <div><div class="eyebrow light">USTALAR UCHUN</div><h2>Mijozlaringizni ko‘paytirmoqchimisiz?</h2><p>Usta24 ga qo‘shiling va Angren aholisiga xizmatingizni taniting.</p></div>
+      <button class="btn btn-white" id="addMasterBanner">Usta sifatida qo‘shilish <span>→</span></button>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">U</span> Usta<span>24</span></a><p>Angren uchun qulay xizmatlar platformasi.</p><small>© 2026 Usta24. Barcha huquqlar himoyalangan.</small></footer>
+
+  <div class="modal hidden" id="masterModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="close-modal" id="closeModal" aria-label="Yopish">×</button>
+      <div class="eyebrow">USTA24 JAMOASIGA QO‘SHILING</div>
+      <h2 id="modalTitle">Usta ma’lumotlarini yuboring</h2>
+      <p class="modal-desc">Bu demo shakl. Ma’lumotlar hozircha faqat shu brauzerda saqlanadi.</p>
+      <form id="masterForm">
+        <label>Ism-familiya<input name="name" required placeholder="Masalan: Akmal Karimov"></label>
+        <label>Xizmat turi
+          <select name="category" required>
+            <option value="">Tanlang</option><option>Elektrik</option><option>Santexnik</option><option>Remont</option><option>Maishiy texnika</option><option>Mebel</option><option>Boshqa</option>
+          </select>
+        </label>
+        <label>Telefon raqam<input name="phone" required type="tel" placeholder="+998 90 123 45 67"></label>
+        <label>Qisqacha ma’lumot<textarea name="about" rows="3" placeholder="Tajriba, xizmat hududi va boshqalar"></textarea></label>
+        <button class="btn btn-primary full" type="submit">Ma’lumotni yuborish</button>
+      </form>
+      <div class="form-message hidden" id="formMessage"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
